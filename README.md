@@ -26,3 +26,5 @@ This project allows users to browse food items, place orders, and maintain order
 ## Project Status
 
 Completed as a semester project.
+## Project Demo
+[Click here to watch the full video demo of the application on my LinkedIn!](https://www.linkedin.com/posts/umme-ruman-7978443a7_java-oop-javaswing-activity-7471905703465713664-4nwQ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGOdM2MBanifPxRAZQHQHHGbXs9WgvfMe0U)
