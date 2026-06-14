@@ -1,0 +1,82 @@
+=== Order 2026-05-11 04:58:00 === 
+Subtotal: Rs. 18000
+Tax: Rs. 900
+Delivery: Rs. 150
+Grand Total: Rs.19050
+Items: 
+ - Chicken Shaslik x6: Rs.18000
+====================================================
+
+=== Order 2026-05-11 07:06:49 === 
+Subtotal: Rs. 3000
+Tax: Rs. 150
+Delivery: Rs. 150
+Grand Total: Rs.3300
+Items: 
+ - Fried Fish x1: Rs.3000
+====================================================
+
+=== Order 2026-05-11 07:07:57 === 
+Subtotal: Rs. 990
+Tax: Rs. 50
+Delivery: Rs. 150
+Grand Total: Rs.1190
+Items: 
+ - Crispy Finger Meal x1: Rs.990
+====================================================
+
+=== Order 2026-05-11 07:13:37 === 
+Subtotal: Rs. 3000
+Tax: Rs. 150
+Delivery: Rs. 150
+Grand Total: Rs.3300
+Items: 
+ - Sriracaha Pizza x1: Rs.3000
+====================================================
+
+=== Order 2026-05-11 11:04:27 === 
+Subtotal: Rs. 800
+Tax: Rs. 40
+Delivery: Rs. 150
+Grand Total: Rs.990
+Items: 
+ - Korean Loaded fries x1: Rs.800
+====================================================
+
+=== Order 2026-05-13 01:24:58 === 
+Subtotal: Rs. 750
+Tax: Rs. 38
+Delivery: Rs. 150
+Grand Total: Rs.938
+Items: 
+ - Zinger Burger x1: Rs.750
+====================================================
+
+=== Order 2026-05-14 15:10:51 === 
+Subtotal: Rs. 800
+Tax: Rs. 40
+Delivery: Rs. 150
+Grand Total: Rs.990
+Items: 
+ - Korean Loaded fries x1: Rs.800
+====================================================
+
+=== Order 2026-05-15 01:13:49 === 
+Subtotal: Rs. 11000
+Tax: Rs. 30
+Delivery: Rs. 100
+Grand Total: Rs.11130
+Items: 
+ - BBQ Platter x1: Rs.6000
+ - Beef Behari Kabab x1: Rs.5000
+====================================================
+
+=== Order 2026-05-15 01:24:58 === 
+Subtotal: Rs. 750
+Tax: Rs. 30
+Delivery: Rs. 100
+Grand Total: Rs.880
+Items: 
+ - Zinger Burger x1: Rs.750
+====================================================
+
